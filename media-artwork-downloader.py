@@ -343,6 +343,11 @@ def pull_show_images(yaml_manager, args):
                 skipped += yaml_manager.get_show_file_count(id)
                 progress.update(t, advance=1)
                 continue
+            
+            # check if the year is a part of the pulled title
+            if year in title:
+                title = title.replace(f"({year})", "").strip()
+
             local_file_name = f"{title} ({year}) [tvdb-{id}]"
             output = f"+ [tvdb-{id}] {title} ({year})"
 
