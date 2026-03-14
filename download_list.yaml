@@ -1,0 +1,332 @@
+movies: # Movie Count: 103 | Image Count: 141 | Commented Out Image Count: 5
+  1327819: # Hoppers (2026) Poster by willtong93 on MediUX. https://mediux.pro/sets/43739
+    url_poster: https://api.mediux.pro/assets/9b17da14-621b-405a-9d3d-9de6b2bd0966
+    url_background: https://api.mediux.pro/assets/ab493797-4cf0-40ca-bbee-a2041ad35965
+  11: # Star Wars (1977) Poster by willtong93 on MediUX. https://mediux.pro/sets/26423
+    url_poster: https://api.mediux.pro/assets/b3f2bf44-ee52-48b6-abd0-d892eb07cf7a
+  1891: # The Empire Strikes Back (1980) Poster by willtong93 on MediUX. https://mediux.pro/sets/26423
+    url_poster: https://api.mediux.pro/assets/46da41cc-88a3-41c0-abd4-fbe6d71e5450
+  1892: # Return of the Jedi (1983) Poster by willtong93 on MediUX. https://mediux.pro/sets/26423
+    url_poster: https://api.mediux.pro/assets/02e0bbd2-1ec4-4608-b478-f83c2a005a2c
+  1893: # Star Wars: Episode I - The Phantom Menace (1999) Poster by willtong93 on MediUX. https://mediux.pro/sets/26423
+    url_poster: https://api.mediux.pro/assets/84e4a561-4581-482f-99af-8fea09a26b77
+  1894: # Star Wars: Episode II - Attack of the Clones (2002) Poster by willtong93 on MediUX. https://mediux.pro/sets/26423
+    url_poster: https://api.mediux.pro/assets/28078899-424b-4528-8ffc-134996cb2a57
+  1895: # Star Wars: Episode III - Revenge of the Sith (2005) Poster by willtong93 on MediUX. https://mediux.pro/sets/26423
+    url_poster: https://api.mediux.pro/assets/b7d5b210-5706-4ebd-a56d-0351a1dd194a
+  140607: # Star Wars: The Force Awakens (2015) Poster by willtong93 on MediUX. https://mediux.pro/sets/26423
+    url_poster: https://api.mediux.pro/assets/7dd0b9f4-6129-4011-a387-5b7e30f18ffa
+  181808: # Star Wars: The Last Jedi (2017) Poster by willtong93 on MediUX. https://mediux.pro/sets/26423
+    url_poster: https://api.mediux.pro/assets/6a02c972-6dbf-4e99-a410-21ac38961b35
+  # 181812: # Star Wars: The Rise of Skywalker (2019) Poster by willtong93 on MediUX. https://mediux.pro/sets/26423
+  #   url_poster: https://api.mediux.pro/assets/c03b307d-c1c6-4a83-a0e2-d44e170bd14c
+  # 330459: # Rogue One: A Star Wars Story (2016) Poster by willtong93 on MediUX. https://mediux.pro/sets/26424
+  #   url_poster: https://api.mediux.pro/assets/d785fc55-6419-4275-b669-ad90012a76ae
+  # 12180: # Star Wars: The Clone Wars (2008) Poster by willtong93 on MediUX. https://mediux.pro/sets/26426
+  #   url_poster: https://api.mediux.pro/assets/3dedf8fb-42d8-4731-9864-2a8061e5050d
+  # 671: # Harry Potter and the Philosopher's Stone (2001) Poster by Aloha_Alona on MediUX. https://mediux.pro/sets/1811
+  #   url_poster: https://api.mediux.pro/assets/188038ce-12dd-412f-9108-e2253f0fff09
+  # 672: # Harry Potter and the Chamber of Secrets (2002) Poster by Aloha_Alona on MediUX. https://mediux.pro/sets/1811
+  #   url_poster: https://api.mediux.pro/assets/ea5f34a2-8641-449e-b476-633ea1e07f82
+  # 673: # Harry Potter and the Prisoner of Azkaban (2004) Poster by Aloha_Alona on MediUX. https://mediux.pro/sets/1811
+  #   url_poster: https://api.mediux.pro/assets/4b859240-e13a-42a0-8a13-e538f5acb651
+  # 674: # Harry Potter and the Goblet of Fire (2005) Poster by Aloha_Alona on MediUX. https://mediux.pro/sets/1811
+  #   url_poster: https://api.mediux.pro/assets/f10f8664-9d45-4b3e-8565-9e96d80d38ae
+  # 675: # Harry Potter and the Order of the Phoenix (2007) Poster by Aloha_Alona on MediUX. https://mediux.pro/sets/1811
+  #   url_poster: https://api.mediux.pro/assets/85ffc5cb-fe35-4665-9777-e3be3276966e
+  # 767: # Harry Potter and the Half-Blood Prince (2009) Poster by Aloha_Alona on MediUX. https://mediux.pro/sets/1811
+  #   url_poster: https://api.mediux.pro/assets/6aa3b835-9985-482b-bea7-668ca4c6cc3f
+  # 12444: # Harry Potter and the Deathly Hallows: Part 1 (2010) Poster by Aloha_Alona on MediUX. https://mediux.pro/sets/1811
+  #   url_poster: https://api.mediux.pro/assets/8ea9fb81-b45f-4e47-a323-8b2fa8537893
+  # 12445: # Harry Potter and the Deathly Hallows: Part 2 (2011) Poster by Aloha_Alona on MediUX. https://mediux.pro/sets/1811
+  #   url_poster: https://api.mediux.pro/assets/264c2f87-225e-4866-a9d6-1b85240738fa
+  # 1726: # Iron Man (2008) Poster by willtong93 on MediUX. https://mediux.pro/sets/24293
+  #   url_poster: https://api.mediux.pro/assets/138e0153-4eff-4ee3-92f4-9740a668df7f
+  #   url_background: https://api.mediux.pro/assets/13aaf0e2-6594-44d6-894c-7e98987f2c4a
+  # 10138: # Iron Man 2 (2010) Poster by willtong93 on MediUX. https://mediux.pro/sets/24293
+  #   url_poster: https://api.mediux.pro/assets/a6f37990-dca0-4ae1-997c-c4ebebb69978
+  #   url_background: https://api.mediux.pro/assets/650580b5-39d5-4a16-b44e-a782a01ecda5
+  # 68721: # Iron Man 3 (2013) Poster by willtong93 on MediUX. https://mediux.pro/sets/24293
+  #   url_poster: https://api.mediux.pro/assets/ed77507e-7026-4446-9d21-a1604787be9b
+  # 22: # Pirates of the Caribbean: The Curse of the Black Pearl (2003) Poster by Olivier_286 on MediUX. https://mediux.pro/sets/25646
+  #   url_poster: https://api.mediux.pro/assets/ba213f80-8b4a-4f1f-9244-26e38a7522ec
+  #   #url_background: https://api.mediux.pro/assets/244cc82a-8e73-4cff-9473-0d29dbafecd7
+  # 58: # Pirates of the Caribbean: Dead Man's Chest (2006) Poster by Olivier_286 on MediUX. https://mediux.pro/sets/25646
+  #   url_poster: https://api.mediux.pro/assets/b3490e5c-6b56-4e7b-890f-b09ec3de9ef5
+  #   #url_background: https://api.mediux.pro/assets/e17be9ab-4286-4231-a5a1-d53a9ff6ac82
+  # 285: # Pirates of the Caribbean: At World's End (2007) Poster by Olivier_286 on MediUX. https://mediux.pro/sets/25646
+  #   url_poster: https://api.mediux.pro/assets/1a6a97dd-ab2e-4a17-9152-9ada84105cc7
+  #   #url_background: https://api.mediux.pro/assets/bbb095d1-a392-47e3-bc16-a60223909ec6
+  # 1865: # Pirates of the Caribbean: On Stranger Tides (2011) Poster by Olivier_286 on MediUX. https://mediux.pro/sets/25646
+  #   url_poster: https://api.mediux.pro/assets/eb15c6b1-f0bd-41a0-8f90-9d8f3cae60c9
+  #   #url_background: https://api.mediux.pro/assets/bce034eb-d30a-48bd-b8c8-3fdcca8f830c
+  # 166426: # Pirates of the Caribbean: Dead Men Tell No Tales (2017) Poster by Olivier_286 on MediUX. https://mediux.pro/sets/25646
+  #   url_poster: https://api.mediux.pro/assets/d25e82a2-ab65-4ebd-9575-e9f56a8bf6b6
+  #   #url_background: https://api.mediux.pro/assets/a648478f-213c-4dbf-bf2c-907982bafe72
+  # 120: # The Lord of the Rings: The Fellowship of the Ring (2001) Poster by Pejamas on MediUX. https://mediux.pro/sets/8564
+  #   url_poster: https://api.mediux.pro/assets/572b40e3-ca21-41e1-b74e-e1f6943221b2
+  # 121: # The Lord of the Rings: The Two Towers (2002) Poster by Pejamas on MediUX. https://mediux.pro/sets/8564
+  #   url_poster: https://api.mediux.pro/assets/92fc5515-906b-4a04-9372-5e5e68ea70e5
+  # 122: # The Lord of the Rings: The Return of the King (2003) Poster by Pejamas on MediUX. https://mediux.pro/sets/8564
+  #   url_poster: https://api.mediux.pro/assets/5fb1d5ac-d6c2-425e-986e-9b2dd3c4cedc
+  # 49051: # The Hobbit: An Unexpected Journey (2012) Poster by Pejamas on MediUX. https://mediux.pro/sets/8565
+  #   url_poster: https://api.mediux.pro/assets/b5072bee-9221-4e60-ba07-baa1b789472e
+  # 57158: # The Hobbit: The Desolation of Smaug (2013) Poster by Pejamas on MediUX. https://mediux.pro/sets/8565
+  #   url_poster: https://api.mediux.pro/assets/8df07b7a-2f92-4247-b965-b590cce5da31
+  # 122917: # The Hobbit: The Battle of the Five Armies (2014) Poster by Pejamas on MediUX. https://mediux.pro/sets/8565
+  #   url_poster: https://api.mediux.pro/assets/a485b41e-e323-4afb-8e97-19d28551fd6a
+  # 170: # 28 Days Later (2002) Poster by willtong93 on MediUX. https://mediux.pro/sets/38737
+  #   url_poster: https://api.mediux.pro/assets/eed1b7e0-59d3-47db-bcc0-f9b6bc62519e
+  #   url_background: https://api.mediux.pro/assets/bbc8b59d-88b1-4e9f-954f-80657e7f35a0
+  # 1562: # 28 Weeks Later (2007) Poster by willtong93 on MediUX. https://mediux.pro/sets/38737
+  #   url_poster: https://api.mediux.pro/assets/649e61db-7762-49e3-afd5-bff7c2fcc38c
+  #   url_background: https://api.mediux.pro/assets/bbc8b59d-88b1-4e9f-954f-80657e7f35a0
+  # 1100988: # 28 Years Later (2025) Poster by willtong93 on MediUX. https://mediux.pro/sets/38737
+  #   url_poster: https://api.mediux.pro/assets/9547d452-64a2-4a5e-8132-11fce9482c9f
+  #   url_background: https://api.mediux.pro/assets/bbc8b59d-88b1-4e9f-954f-80657e7f35a0
+  # 1272837: # 28 Years Later: The Bone Temple (2026) Poster by willtong93 on MediUX. https://mediux.pro/sets/38737
+  #   url_poster: https://api.mediux.pro/assets/5f1d2cb5-765b-416d-9ee7-25fd47637404
+  #   url_background: https://api.mediux.pro/assets/bbc8b59d-88b1-4e9f-954f-80657e7f35a0
+  # 293660: # Deadpool (2016) Poster by MiniZaki on MediUX. https://mediux.pro/sets/26306
+  #   url_poster: https://api.mediux.pro/assets/b399ce20-651e-4295-82b6-d3e00de3a94e
+  # 383498: # Deadpool 2 (2018) Poster by MiniZaki on MediUX. https://mediux.pro/sets/26306
+  #   url_poster: https://api.mediux.pro/assets/bdec0ecb-8a47-48e2-86ba-a8d3743c1b83
+  # 533535: # Deadpool & Wolverine (2024) Poster by MiniZaki on MediUX. https://mediux.pro/sets/26306
+  #   url_poster: https://api.mediux.pro/assets/b03e99e0-af2b-4d71-82ad-2e8f6ac53ec5
+  # 862: # Toy Story (1995) Poster by Olivier_286 on MediUX. https://mediux.pro/sets/15639
+  #   url_poster: https://api.mediux.pro/assets/184ff968-9ec1-48e2-9dd1-fe9c54becb68
+  #   url_background: https://api.mediux.pro/assets/e2f64e6d-bea8-4fbf-8c1c-22f1c004e756
+  # 863: # Toy Story 2 (1999) Poster by Olivier_286 on MediUX. https://mediux.pro/sets/15639
+  #   url_poster: https://api.mediux.pro/assets/a5412aa1-f1a2-4526-a52f-707683be7d10
+  #   url_background: https://api.mediux.pro/assets/f6d75caa-4084-47c3-9a99-58b56ea7b99a
+  # 10193: # Toy Story 3 (2010) Poster by Olivier_286 on MediUX. https://mediux.pro/sets/15639
+  #   url_poster: https://api.mediux.pro/assets/8ba12a44-80db-422e-9a46-93a560466916
+  #   url_background: https://api.mediux.pro/assets/9e703844-5528-469d-9988-63f505239892
+  # 301528: # Toy Story 4 (2019) Poster by Olivier_286 on MediUX. https://mediux.pro/sets/15639
+  #   url_poster: https://api.mediux.pro/assets/87a42096-f1df-4e3d-abce-aa6cf7ca191d
+  #   url_background: https://api.mediux.pro/assets/07c72cf2-30de-474c-a106-358d6613b7b7
+  # 14160: # Up (2009) Poster by Olivier_286 on MediUX. https://mediux.pro/sets/15641
+  #   url_poster: https://api.mediux.pro/assets/380fdd60-c697-4ff9-8c76-5da746acbac7
+  #   url_background: https://api.mediux.pro/assets/ebcc6d40-22f6-4606-8ab5-fcb1839f4e5c
+  # 12: # Finding Nemo (2003) Poster by Olivier_286 on MediUX. https://mediux.pro/sets/15688
+  #   url_poster: https://api.mediux.pro/assets/2fe918fb-4b54-49d1-9102-faa4cc87e737
+  #   url_background: https://api.mediux.pro/assets/f6577851-fb30-48c0-b402-02af3ac69a10
+  # 127380: # Finding Dory (2016) Poster by Olivier_286 on MediUX. https://mediux.pro/sets/15688
+  #   url_poster: https://api.mediux.pro/assets/ba012aed-524c-41ce-a204-da8bd1842b4d
+  #   url_background: https://api.mediux.pro/assets/a34a919c-0ac2-408d-b386-e00d210f79e1
+  # 920: # Cars (2006) Poster by Olivier_286 on MediUX. https://mediux.pro/sets/17462
+  #   url_poster: https://api.mediux.pro/assets/ac2a6f9e-b3b8-48f4-b717-4768783cc5c1
+  #   url_background: https://api.mediux.pro/assets/d7c6f54a-520b-4003-b3d5-3bd2e3689c64
+  # 49013: # Cars 2 (2011) Poster by Olivier_286 on MediUX. https://mediux.pro/sets/17462
+  #   url_poster: https://api.mediux.pro/assets/2c1327a5-78ef-47cb-81ea-a1c9e1db4ccb
+  #   url_background: https://api.mediux.pro/assets/03fbcfbe-dd02-4842-82d3-38cc4b20b666
+  # 260514: # Cars 3 (2017) Poster by Olivier_286 on MediUX. https://mediux.pro/sets/17462
+  #   url_poster: https://api.mediux.pro/assets/a0e59c8b-2e6e-4582-87d5-222755a0fe73
+  #   url_background: https://api.mediux.pro/assets/507127a5-ed96-4999-b338-e6a203f4d543
+  # 150540: # Inside Out (2015) Poster by Olivier_286 on MediUX. https://mediux.pro/sets/22804
+  #   url_poster: https://api.mediux.pro/assets/6d5ce8a6-9f5f-4009-b923-d081cc481ec8
+  #   url_background: https://api.mediux.pro/assets/8f4db695-ff23-4c72-a084-3be5f152509f
+  # 1022789: # Inside Out 2 (2024) Poster by Olivier_286 on MediUX. https://mediux.pro/sets/22804
+  #   url_poster: https://api.mediux.pro/assets/2430f1b7-771e-4dbf-8fb8-4194ef64c1e8
+  #   url_background: https://api.mediux.pro/assets/9aeb6ea1-a944-4c3f-b32a-07cf1bee99c0
+  # 2062: # Ratatouille (2007) Poster by Olivier_286 on MediUX. https://mediux.pro/sets/18390
+  #   url_poster: https://api.mediux.pro/assets/e2381470-e706-4d23-84ff-851aad054e0c
+  #   url_background: https://api.mediux.pro/assets/6f8334db-f4c0-45b9-bea6-382a356647d1
+  # 10681: # WALL·E (2008) Poster by Olivier_286 on MediUX. https://mediux.pro/sets/16627
+  #   url_poster: https://api.mediux.pro/assets/261ea3e8-9c76-441e-a8d5-d7640f638f0e
+  #   url_background: https://api.mediux.pro/assets/fc2d90bb-af3e-4322-9f47-66aee13a8585
+  # 9487: # A Bug's Life (1998) Poster by Olivier_286 on MediUX. https://mediux.pro/sets/15972
+  #   url_poster: https://api.mediux.pro/assets/f1878b49-6812-4753-a764-0d0662e29286
+  #   url_background: https://api.mediux.pro/assets/1c52e02f-a390-4713-a455-3aeada04bbab
+  # 585: # Monsters, Inc. (2001) Poster by Olivier_286 on MediUX. https://mediux.pro/sets/15971
+  #   url_poster: https://api.mediux.pro/assets/18ddb03f-6f8d-4a6f-b0b5-0b8bbf559923
+  #   url_background: https://api.mediux.pro/assets/27dab784-ff4c-4596-81d8-e18e1fb643ed
+  # 62211: # Monsters University (2013) Poster by Olivier_286 on MediUX. https://mediux.pro/sets/15971
+  #   url_poster: https://api.mediux.pro/assets/eb571713-5870-469b-8afb-19c9ac276e6a
+  #   url_background: https://api.mediux.pro/assets/5d30535e-3128-479d-9621-4f881805319e
+  # 9806: # The Incredibles (2004) Poster by Olivier_286 on MediUX. https://mediux.pro/sets/17367
+  #   url_poster: https://api.mediux.pro/assets/9f3e28e1-e4b1-4d5e-8341-6f9c6c478de0
+  #   url_background: https://api.mediux.pro/assets/14cf2976-b052-40c4-95bd-71b70728a7bd
+  # 260513: # Incredibles 2 (2018) Poster by Olivier_286 on MediUX. https://mediux.pro/sets/17367
+  #   url_poster: https://api.mediux.pro/assets/0bb9fccc-5b39-4772-bc8c-aed918d0c531
+  #   url_background: https://api.mediux.pro/assets/0c5e4cc8-bbf8-4d14-9cde-0ccda4536b18
+  # 62177: # Brave (2012) Poster by Olivier_286 on MediUX. https://mediux.pro/sets/18081
+  #   url_poster: https://api.mediux.pro/assets/5ee49b3e-6aa2-4600-944c-9c5b690e7825
+  #   url_background: https://api.mediux.pro/assets/40df2760-84a9-4c9c-9ac7-d1a57a0dae82
+  # 2501: # The Bourne Identity (2002) Poster by willtong93 on MediUX. https://mediux.pro/sets/26436
+  #   url_poster: https://api.mediux.pro/assets/0770acb9-9900-4507-ab5e-90cfb00588cd
+  # 2502: # The Bourne Supremacy (2004) Poster by willtong93 on MediUX. https://mediux.pro/sets/26436
+  #   url_poster: https://api.mediux.pro/assets/f71b8a38-3af7-48f4-85c0-2031845fa226
+  # 2503: # The Bourne Ultimatum (2007) Poster by willtong93 on MediUX. https://mediux.pro/sets/26436
+  #   url_poster: https://api.mediux.pro/assets/f4837f78-5907-4dca-9d53-a439c3d5464b
+  # 49040: # The Bourne Legacy (2012) Poster by willtong93 on MediUX. https://mediux.pro/sets/26436
+  #   url_poster: https://api.mediux.pro/assets/db0ed1fb-820c-430c-96d7-7e290ed185cc
+  # 324668: # Jason Bourne (2016) Poster by willtong93 on MediUX. https://mediux.pro/sets/26436
+  #   url_poster: https://api.mediux.pro/assets/b45cd1cc-645b-4c0b-8e28-6aa0a7b8b422
+  # 118340: # Guardians of the Galaxy (2014) Poster by willtong93 on MediUX. https://mediux.pro/sets/24338
+  #   url_poster: https://api.mediux.pro/assets/e6231a11-f36f-44ca-aca5-461300bf3f0d
+  #   url_background: https://api.mediux.pro/assets/4eeb0a9a-341d-4267-9837-c716b88aa937
+  # 283995: # Guardians of the Galaxy Vol. 2 (2017) Poster by willtong93 on MediUX. https://mediux.pro/sets/24338
+  #   url_poster: https://api.mediux.pro/assets/0123d403-2923-49b8-a16c-3a530c4efa1c
+  # 447365: # Guardians of the Galaxy Vol. 3 (2023) Poster by willtong93 on MediUX. https://mediux.pro/sets/24338
+  #   url_poster: https://api.mediux.pro/assets/d69aaa00-68c5-4d7e-b561-ec2923608aa4
+  # 24428: # The Avengers (2012) Poster by willtong93 on MediUX. https://mediux.pro/sets/24297
+  #   url_poster: https://api.mediux.pro/assets/abcd43f3-65b6-4ae0-914b-4090122ac6c1
+  # 99861: # Avengers: Age of Ultron (2015) Poster by willtong93 on MediUX. https://mediux.pro/sets/24297
+  #   url_poster: https://api.mediux.pro/assets/cb3499d9-b8b4-4b04-9558-30f17192738f
+  # 299536: # Avengers: Infinity War (2018) Poster by willtong93 on MediUX. https://mediux.pro/sets/24297
+  #   url_poster: https://api.mediux.pro/assets/0fb58410-22ec-4e0f-9407-cc279f46b57f
+  #   url_background: https://api.mediux.pro/assets/615b4d20-057f-4fef-8137-a66bf62297d9
+  # 299534: # Avengers: Endgame (2019) Poster by willtong93 on MediUX. https://mediux.pro/sets/24297
+  #   url_poster: https://api.mediux.pro/assets/6b96abe6-0aa3-4ef9-ad3a-da9896334540
+  # 1771: # Captain America: The First Avenger (2011) Poster by willtong93 on MediUX. https://mediux.pro/sets/24298
+  #   url_poster: https://api.mediux.pro/assets/d4cd3866-6d68-4dc9-9ec9-a9ee8c1f4991
+  # 100402: # Captain America: The Winter Soldier (2014) Poster by willtong93 on MediUX. https://mediux.pro/sets/24298
+  #   url_poster: https://api.mediux.pro/assets/1e991243-b312-42fb-b460-2bb29a323b0c
+  #   url_background: https://api.mediux.pro/assets/e2635a14-2198-4bbc-b2da-a64d48b8131c
+  # 271110: # Captain America: Civil War (2016) Poster by willtong93 on MediUX. https://mediux.pro/sets/24298
+  #   url_poster: https://api.mediux.pro/assets/4d37694c-04e4-49c1-bc7f-14efabcb202a
+  # 822119: # Captain America: Brave New World (2025) Poster by willtong93 on MediUX. https://mediux.pro/sets/24298
+  #   url_poster: https://api.mediux.pro/assets/f86cd17e-7024-4121-b73b-df58f833e69f
+  #   url_background: https://api.mediux.pro/assets/4df6ccbc-2726-47fb-b6a9-8249624ab15f
+  # 315635: # Spider-Man: Homecoming (2017) Poster by willtong93 on MediUX. https://mediux.pro/sets/24304
+  #   url_poster: https://api.mediux.pro/assets/30848807-e466-4c3a-b29d-ab69891866df
+  #   url_background: https://api.mediux.pro/assets/49926461-e6d9-4724-8e4a-7ff4ae058b82
+  # 429617: # Spider-Man: Far From Home (2019) Poster by willtong93 on MediUX. https://mediux.pro/sets/24304
+  #   url_poster: https://api.mediux.pro/assets/66ae00ce-f172-4b91-a6fa-cdfaf10c7fe2
+  # 634649: # Spider-Man: No Way Home (2021) Poster by willtong93 on MediUX. https://mediux.pro/sets/24304
+  #   url_poster: https://api.mediux.pro/assets/104f277e-d77c-4b48-92ed-057f774f3065
+  # 10195: # Thor (2011) Poster by willtong93 on MediUX. https://mediux.pro/sets/24310
+  #   url_poster: https://api.mediux.pro/assets/11711f92-99b5-4fd7-b738-ea42895a40ac
+  #   url_background: https://api.mediux.pro/assets/4f03e7ac-0942-4c9d-b657-ad6b6cc5e338
+  # 76338: # Thor: The Dark World (2013) Poster by willtong93 on MediUX. https://mediux.pro/sets/24310
+  #   url_poster: https://api.mediux.pro/assets/714150b4-a5e5-49be-9730-28621f6db013
+  # 284053: # Thor: Ragnarok (2017) Poster by willtong93 on MediUX. https://mediux.pro/sets/24310
+  #   url_poster: https://api.mediux.pro/assets/3f75a9ca-1bff-4bf9-9fbc-ce0a5e23581f
+  # 616037: # Thor: Love and Thunder (2022) Poster by willtong93 on MediUX. https://mediux.pro/sets/24310
+  #   url_poster: https://api.mediux.pro/assets/8304b46d-492e-4e14-8aba-7b127c6f1813
+  # 284052: # Doctor Strange (2016) Poster by willtong93 on MediUX. https://mediux.pro/sets/24314
+  #   url_poster: https://api.mediux.pro/assets/810c19e5-af56-49d2-b8b1-47ad91c57bfc
+  #   url_background: https://api.mediux.pro/assets/8041e41c-2c8e-4450-9754-2d67b7d61539
+  # 453395: # Doctor Strange in the Multiverse of Madness (2022) Poster by willtong93 on MediUX. https://mediux.pro/sets/24314
+  #   url_poster: https://api.mediux.pro/assets/c1d9ae53-404f-4f85-a0ca-63e7db3d69c7
+  # 102899: # Ant-Man (2015) Poster by willtong93 on MediUX. https://mediux.pro/sets/24332
+  #   url_poster: https://api.mediux.pro/assets/5a6ba463-b3ce-40a4-8c4a-0d5acf110360
+  #   url_background: https://api.mediux.pro/assets/9712268c-dc1a-4d41-9446-1affbd869601
+  # 363088: # Ant-Man and the Wasp (2018) Poster by willtong93 on MediUX. https://mediux.pro/sets/24332
+  #   url_poster: https://api.mediux.pro/assets/eb463947-53b5-4a05-a768-0c7a58e7b0cf
+  # 640146: # Ant-Man and the Wasp: Quantumania (2023) Poster by willtong93 on MediUX. https://mediux.pro/sets/24332
+  #   url_poster: https://api.mediux.pro/assets/287f53b2-c4fa-4462-bf41-13a80b59cbf6
+  # 299537: # Captain Marvel (2019) Poster by willtong93 on MediUX. https://mediux.pro/sets/24335
+  #   url_poster: https://api.mediux.pro/assets/3ef9039c-ed38-4518-9b7f-3b4fe4582cad
+  #   url_background: https://api.mediux.pro/assets/3512874d-1cbc-430d-9469-0230520a2ff6
+  # 609681: # The Marvels (2023) Poster by willtong93 on MediUX. https://mediux.pro/sets/24335
+  #   url_poster: https://api.mediux.pro/assets/cdcccb66-fe45-4fb4-b385-1416ddcb3732
+  # 284054: # Black Panther (2018) Poster by willtong93 on MediUX. https://mediux.pro/sets/24337
+  #   url_poster: https://api.mediux.pro/assets/5d2f31b8-deea-4e9d-9412-3b5345c47c74
+  #   url_background: https://api.mediux.pro/assets/ec9208c6-c0a6-45a0-80a0-53efd540fba5
+  # 505642: # Black Panther: Wakanda Forever (2022) Poster by willtong93 on MediUX. https://mediux.pro/sets/24337
+  #   url_poster: https://api.mediux.pro/assets/b152459c-c07e-46a3-8daa-09c96ebbf6ab
+  # 497698: # Black Widow (2021) Poster by willtong93 on MediUX. https://mediux.pro/sets/24342
+  #   url_poster: https://api.mediux.pro/assets/c33c3567-16ae-48c4-b1d7-9be0bf30b096
+  # 566525: # Shang-Chi and the Legend of the Ten Rings (2021) Poster by willtong93 on MediUX. https://mediux.pro/sets/24344
+  #   url_poster: https://api.mediux.pro/assets/4ec65efa-a6a1-482e-b344-42259f472361
+  # 524434: # Eternals (2021) Poster by willtong93 on MediUX. https://mediux.pro/sets/24345
+  #   url_poster: https://api.mediux.pro/assets/0fee06fb-4a9d-4231-ba59-bd887bedf91e
+  # 1724: # The Incredible Hulk (2008) Poster by willtong93 on MediUX. https://mediux.pro/sets/24343
+  #   url_poster: https://api.mediux.pro/assets/ca6ed4a2-ee71-40c4-8527-01d781512f13
+  # 986056: # Thunderbolts* (2025) Poster by willtong93 on MediUX. https://mediux.pro/sets/25666
+  #   url_poster: https://api.mediux.pro/assets/4ee3da9d-c0b0-48dc-866a-150adfa2ca19
+  # 617126: # The Fantastic 4: First Steps (2025) Poster by willtong93 on MediUX. https://mediux.pro/sets/33977
+  #   url_poster: https://api.mediux.pro/assets/b24bd6e2-4fc6-4bce-a1d7-8db5a5e8bd7c
+  #   url_background: https://api.mediux.pro/assets/1b81d7f7-0b92-4398-9846-f5811e9e051d
+  # 70160: # The Hunger Games (2012) Poster by willtong93 on MediUX. https://mediux.pro/sets/27060
+  #   url_poster: https://api.mediux.pro/assets/49e1ca7f-acac-4f92-be0e-ff82a0577fc2
+  # 101299: # The Hunger Games: Catching Fire (2013) Poster by willtong93 on MediUX. https://mediux.pro/sets/27060
+  #   url_poster: https://api.mediux.pro/assets/144a11bb-d37b-4f7f-a4df-963689093955
+  # 131631: # The Hunger Games: Mockingjay - Part 1 (2014) Poster by willtong93 on MediUX. https://mediux.pro/sets/27060
+  #   url_poster: https://api.mediux.pro/assets/85399c6d-1866-433b-be57-3df5e6427597
+  # 131634: # The Hunger Games: Mockingjay - Part 2 (2015) Poster by willtong93 on MediUX. https://mediux.pro/sets/27060
+  #   url_poster: https://api.mediux.pro/assets/26d66292-d1a8-4f95-8468-a0556599980d
+  # 1232546: # Until Dawn (2025) Poster by willtong93 on MediUX. https://mediux.pro/sets/33372
+  #   url_poster: https://api.mediux.pro/assets/ad1c3f4d-95d1-4018-90c6-5886663176e5
+  #   url_background: https://api.mediux.pro/assets/20c15626-449b-481a-8f1d-4c2337e98143
+
+shows: # Show Count: 2 | Total Season Count: 4 | Total Episode Count: 29 | Total File Count: 36
+  390430: # TVDB id for The White Lotus. Set by willtong93 on MediUX. https://mediux.pro/sets/7047    Season Count: 3 | Episode Count: 21 | File Count: 26
+    url_poster: https://api.mediux.pro/assets/567e0fbf-bc1e-4bb6-90a1-512d899e0bcd
+    url_background: https://api.mediux.pro/assets/a6181cce-de7c-4f7d-9457-41b52ef42c2b
+    seasons:
+      1:
+        url_poster: https://api.mediux.pro/assets/eb9d545f-7f56-456d-bbe5-426c327eb3f7
+        episodes:
+          1:
+            url_poster: https://api.mediux.pro/assets/831bd0a2-ec1b-4e31-995f-e1e280162d92
+          2:
+            url_poster: https://api.mediux.pro/assets/f725fd1d-ca6d-49bf-83ed-d24a6dce840a
+          3:
+            url_poster: https://api.mediux.pro/assets/81dce481-8686-47c9-9c7c-5ee01b0bd512
+          4:
+            url_poster: https://api.mediux.pro/assets/0ee70566-0cd7-45ae-9ec5-4f9faec65855
+          5:
+            url_poster: https://api.mediux.pro/assets/610da686-a70c-42ca-b220-07844f4f2e2c
+          6:
+            url_poster: https://api.mediux.pro/assets/c8efffa9-cb03-4ef1-a124-4bc1ee8eb580
+      2:
+        url_poster: https://api.mediux.pro/assets/5f28e656-2bf4-4fdc-8a36-3a523999067a
+        episodes:
+          1:
+            url_poster: https://api.mediux.pro/assets/85c1564d-e1e9-4ace-ae3c-5f808a4fe21e
+          2:
+            url_poster: https://api.mediux.pro/assets/4701086f-1124-43e4-96cc-a893c56335ae
+          3:
+            url_poster: https://api.mediux.pro/assets/99da09a9-e360-4e1e-aa48-5eb64fa4462f
+          4:
+            url_poster: https://api.mediux.pro/assets/df7f6a26-1d3d-476a-a4c0-28cea3e23e2d
+          5:
+            url_poster: https://api.mediux.pro/assets/6cea8ba4-7f23-4905-8151-2821803af5e4
+          6:
+            url_poster: https://api.mediux.pro/assets/fb6ccb2f-ed37-4c6d-8b40-09f903030720
+          7:
+            url_poster: https://api.mediux.pro/assets/d00b44af-8a0d-4172-aa12-8fb64e4abd7a
+      3:
+        url_poster: https://api.mediux.pro/assets/c32dc541-3394-4ee9-b15b-2c4ed94f355c
+        episodes:
+          1:
+            url_poster: https://api.mediux.pro/assets/0de09fc2-6680-488e-a35e-52568cf36329
+          2:
+            url_poster: https://api.mediux.pro/assets/58d76b10-4949-48e9-9d33-a9e4917d770f
+          3:
+            url_poster: https://api.mediux.pro/assets/463e44e0-6d84-436b-ac4c-8b74acd1f979
+          4:
+            url_poster: https://api.mediux.pro/assets/c130ecd1-4235-466c-ac20-3773f877edc4
+          5:
+            url_poster: https://api.mediux.pro/assets/1b536481-7c23-46ff-b875-d4689966c1e4
+          6:
+            url_poster: https://api.mediux.pro/assets/f4f72b59-2ecc-4683-aa10-9d3b011da4b7
+          7:
+            url_poster: https://api.mediux.pro/assets/bf8e9cfc-c9bc-4377-a0d9-87a7148a2325
+          8:
+            url_poster: https://api.mediux.pro/assets/89e6ae14-2418-40c7-88a4-b614bd74fd63
+  450633: # TVDB id for Young Sherlock. Set by willtong93 on MediUX. https://mediux.pro/sets/42308    Season Count: 1 | Episode Count: 8 | File Count: 10
+    url_poster: https://api.mediux.pro/assets/cbb5c8cb-35ca-4c97-8100-cc79dff82872
+    seasons:
+      1:
+        url_poster: https://api.mediux.pro/assets/36e955c2-eb8f-40bc-abec-2d420ad1076a
+        episodes:
+          1:
+            url_poster: https://api.mediux.pro/assets/622b3258-fc9d-4394-ba28-95e38a98da6c
+          2:
+            url_poster: https://api.mediux.pro/assets/5a146162-2bb5-4b04-a5b9-47931beb3762
+          3:
+            url_poster: https://api.mediux.pro/assets/17dfbfbb-f0ed-476f-b365-144459797674
+          4:
+            url_poster: https://api.mediux.pro/assets/115c248e-a77d-4b18-89ab-5eb36d555022
+          5:
+            url_poster: https://api.mediux.pro/assets/6c6d56b0-64ed-404f-879a-3b5435433a26
+          6:
+            url_poster: https://api.mediux.pro/assets/82786930-4b93-407f-b8ec-b4302453bd46
+          7:
+            url_poster: https://api.mediux.pro/assets/6b0ff10a-d2b0-4f45-bbe3-1dd381d73d56
+          8:
+            url_poster: https://api.mediux.pro/assets/34d55715-0e90-46e2-bf3c-a5f9047a76ff

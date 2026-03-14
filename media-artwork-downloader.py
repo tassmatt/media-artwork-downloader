@@ -364,7 +364,7 @@ def pull_show_images(yaml_manager, args):
 
 
 
-
+            print(f"{output}...")
 
             # download tv show poster
             poster_url = data.get("url_poster")
@@ -375,11 +375,11 @@ def pull_show_images(yaml_manager, args):
                     download_image(args, poster_url, local_poster_dest)
                     pulled += 1
                     if (args.verbose):
-                        output += "\n     ✓ Poster"
+                        print(f"✓ Poster")
                 else:
                     skipped += 1
                     if (args.verbose):
-                        output += "\n     ✗ Poster -- File already exists"
+                        print(f"✗ Poster -- File already exists")
         
             # download tv show background
             background_url = data.get("url_background")
@@ -390,11 +390,11 @@ def pull_show_images(yaml_manager, args):
                     download_image(args, background_url, local_background_dest)
                     pulled += 1
                     if (args.verbose):
-                        output += "\n     ✓ Background"
+                        print(f"✓ Background")
                 else:
                     skipped += 1
                     if (args.verbose):
-                        output += "\n     ✗ Background -- File already exists"
+                        print(f"✗ Background -- File already exists")
 
             # download season posters and episode thumbnails
             for season_num, season_data in data.get("seasons", {}).items():
@@ -407,11 +407,11 @@ def pull_show_images(yaml_manager, args):
                         download_image(args, season_poster_url, local_destination)
                         pulled += 1
                         if (args.verbose):
-                            output += f"\n     ✓ Poster (Season {season_num})"
+                            print(f"✓ Poster (Season {season_num})")
                     else:
                         skipped += 1
                         if (args.verbose):
-                            output += f"\n     ✗ Poster (Season {season_num}) -- File already exists"
+                            print(f"✗ Poster (Season {season_num}) -- File already exists")
 
                 for ep_num, ep_data in season_data.get("episodes", {}).items():
                     ep_url = ep_data.get("url_poster")
@@ -422,11 +422,11 @@ def pull_show_images(yaml_manager, args):
                             download_image(args, ep_url, local_destination)
                             pulled += 1
                             if (args.verbose):
-                                output += f"\n     ✓ Thumbnail (Epsiode {ep_num})"
+                                print(f"✓ Thumbnail (Epsiode {ep_num})")
                         else:
                             skipped += 1
                             if (args.verbose):
-                                output += f"\n     ✗ Thumbnail (Epsiode {ep_num}) -- File already exists"
+                                print(f"✗ Thumbnail (Epsiode {ep_num}) -- File already exists")
             
             progress.update(t, advance=1)
             print(output)
@@ -441,7 +441,6 @@ def pull_show_images(yaml_manager, args):
 
 
 
-## TODO: Edit/clean up/comb through the sync functionality
 
 def sync_library(args):
     print()

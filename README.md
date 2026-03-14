@@ -54,6 +54,7 @@ YAML data can be found for any fanart on the Mediux website. When selecting an i
 The 'download_list.yaml' file is structured exactly how it's copied from Mediux. Here is an example with the YAML structure often found for movie titles:
 
 ```
+movies:
   #####: # Title (Year) Poster by Author on MediUX. Reference URL
     url_poster: https://example.url.com
     url_background: https://example.url.com
@@ -62,6 +63,7 @@ The 'download_list.yaml' file is structured exactly how it's copied from Mediux.
 Here is an example with the YAML structure often found for TV shows:
 
 ```
+shows:
   #####: # TVDB id for Title. Set by Author on MediUX. Reference URL
     url_poster: https://example.url.com
     url_background: https://example.url.com
